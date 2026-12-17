@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.common",
-  "displayName": "Deucarian Common",
+  "displayName": "KernKit Common",
   "samplePolicy": "compiled-example",
   "ownedCapabilities": [
     "unity-object-lifetime",
