@@ -1,8 +1,8 @@
-# Deucarian Common
+# KernKit Common
 
 ## What this is
 
-`com.deucarian.common` is a tiny, dependency-free Unity runtime package for approved low-level primitives shared across Deucarian packages.
+`com.deucarian.common` provides shared easing curves and safe Unity object cleanup for KernKits. It has no package dependencies.
 
 Common is not a miscellaneous utility package. It owns only approved low-level shared runtime primitives that have organization-wide reuse evidence.
 
@@ -11,8 +11,8 @@ Current package version: `0.3.0`.
 ## When to use it
 
 - You need the approved transient Unity object cleanup helper.
-- You need the approved shared Deucarian easing presets for package-owned runtime motion.
-- You are writing a Deucarian package that already has a governed reason to depend on Common.
+- You need shared easing presets for runtime motion.
+- Your package uses a Common API directly.
 
 ## When not to use it
 
@@ -69,7 +69,7 @@ public sealed class RuntimeCleanupExample : MonoBehaviour
 }
 ```
 
-Use the shared easing presets when a Deucarian runtime motion system needs a governed easing curve:
+Use the same easing curve across runtime animations.
 
 ```csharp
 float eased = DeucarianEasingUtility.Evaluate(DeucarianEasing.EaseOutSoftBack, normalizedTime);
@@ -99,7 +99,7 @@ not this dependency-free preset utility.
 Works with:
 
 - runtime packages that directly own transient Unity object cleanup,
-- runtime motion systems that need approved shared Deucarian easing presets.
+- runtime motion systems that need the shared easing presets.
 
 Does not own:
 
@@ -150,7 +150,7 @@ git diff --check
 ## Architecture / Contributor Notes
 
 - [AGENTS.md](AGENTS.md) contains repository-specific ownership and Codex guidance.
-- Deucarian architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
+- KernKits architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
 - Capability ownership is tracked in [CAPABILITY_OWNERSHIP.md](https://github.com/Deucarian/Package-Registry/blob/develop/CAPABILITY_OWNERSHIP.md).
 
 ## License
