@@ -1,8 +1,8 @@
 {
   "name": "com.deucarian.common",
   "version": "0.3.0",
-  "displayName": "Deucarian Common",
-  "description": "Tiny dependency-free runtime primitives shared across Deucarian packages.",
+  "displayName": "KernKit Common",
+  "description": "Shared easing curves and safe Unity object cleanup for KernKits. No package dependencies.",
   "license": "MIT",
   "unity": "2021.3",
   "author": {
@@ -13,7 +13,8 @@
     "url": "git+https://github.com/Deucarian/Common.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit",
+    "kernkits",
     "common",
     "unity",
     "runtime"
